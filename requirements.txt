@@ -1,0 +1,7 @@
+ipykernel>=6.29
+matplotlib>=3.9
+nbconvert>=7.16
+notebook>=7.2
+numpy>=2.1
+pandas>=2.2.3
+squarify>=0.4.5
